@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generator Bio WA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:20px;">
+
+<h2>🔥 Generator Bio WhatsApp</h2>
+
+<input type="text" id="nama" placeholder="Masukkan nama kamu" style="padding:10px;width:80%;">
+<br><br>
+
+<button onclick="buat()" style="padding:10px 20px;">Buat Bio</button>
+
+<p id="hasil" style="margin-top:20px;font-size:18px;"></p>
+
+<script>
+function buat() {
+  var nama = document.getElementById("nama").value;
+  document.getElementById("hasil").innerHTML =
+  "Halo, saya " + nama + " 😎 | Fokus sukses 💸";
+}
+</script>
+
+</body>
+</html>
